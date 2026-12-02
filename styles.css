@@ -1,0 +1,36 @@
+:root {
+  color-scheme: light;
+  --deep-green: #123c36;
+  --soft-green: #e8f2ed;
+  --ink: #1e2926;
+}
+
+body {
+  min-height: 100vh;
+  background: #f5f7f6;
+  color: var(--ink);
+}
+
+.app-header {
+  color: #fff;
+  background: linear-gradient(120deg, #123c36, #246553);
+}
+
+.app-header .lead { color: #d9e9e2; }
+.eyebrow { color: #b8ddcc; font-size: .75rem; letter-spacing: .12em; font-weight: 700; }
+.order-card { height: 100%; border: 1px solid #e2e9e5; border-radius: 1rem; box-shadow: 0 .3rem 1.2rem #173a2c0b; }
+.order-card .card-body { padding: 1.25rem; }
+.order-number { color: var(--deep-green); }
+.detail-label { color: #64736c; font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; }
+.detail-value { font-weight: 600; overflow-wrap: anywhere; }
+.service-list { border-top: 1px solid #e8eeeb; }
+.service-item + .service-item { border-top: 1px dashed #dfe8e3; }
+.service-note { color: #64736c; font-size: .875rem; }
+.badge-open { background: var(--soft-green); color: #175a3f; }
+.empty-state { border: 1px dashed #b8c9c0; border-radius: 1rem; background: #fff; }
+
+@media (max-width: 575.98px) {
+  .app-header .container { padding-top: 2rem !important; padding-bottom: 2rem !important; }
+  .order-card .card-body { padding: 1rem; }
+  .action-button { width: 100%; }
+}
